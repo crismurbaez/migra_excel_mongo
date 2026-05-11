@@ -435,3 +435,5 @@ Archivo cargado. Se procesarán 431 empresas.
 
 Hay 283 registros originales en mongo.
 Son 403 migradas con éxito y 28 empresas no se migraron por error de duplicados y otros.
+
+

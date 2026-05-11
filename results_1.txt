@@ -1,0 +1,433 @@
+
+Archivo cargado. Se procesarán 429 empresas.
+--- Inicio de migración: Mon May 11 09:59:14 2026 ---
+✅ [287] Abstracta -> Guardado correctamente.
+✅ [288] Abstracta -> Guardado correctamente.
+✅ [289] Arcsona -> Guardado correctamente.
+✅ [290] Arkano Software -> Guardado correctamente.
+✅ [291] Arnaldo C. Castro -> Guardado correctamente.
+✅ [292] AsapDevelopers -> Guardado correctamente.
+✅ [293] Attica Labs -> Guardado correctamente.
+✅ [294] BigCheese -> Guardado correctamente.
+✅ [295] Blend -> Guardado correctamente.
+✅ [296] Bloque -> Guardado correctamente.
+✅ [297] Cavepot -> Guardado correctamente.
+✅ [298] CONATEL -> Guardado correctamente.
+✅ [299] CreateThrive -> Guardado correctamente.
+✅ [300] DATASEC -> Guardado correctamente.
+✅ [301] Delto -> Guardado correctamente.
+✅ [302] dLocal -> Guardado correctamente.
+✅ [303] DVelop -> Guardado correctamente.
+✅ [304] Evertec -> Guardado correctamente.
+✅ [305] Formula -> Guardado correctamente.
+✅ [306] Fusion IT -> Guardado correctamente.
+✅ [307] GeneXus -> Guardado correctamente.
+✅ [308] GoGrow -> Guardado correctamente.
+✅ [309] Hattrick-IT -> Guardado correctamente.
+✅ [310] HIKKO -> Guardado correctamente.
+✅ [311] IBM Uruguay -> Guardado correctamente.
+✅ [312] ICA -> Guardado correctamente.
+✅ [313] Infocorp -> Guardado correctamente.
+✅ [314] Infogain -> Guardado correctamente.
+✅ [315] INFUY -> Guardado correctamente.
+✅ [316] Ingenious -> Guardado correctamente.
+✅ [317] Inswitch -> Guardado correctamente.
+⚠️ [318] Inswitch -> Error 500
+✅ [319] Intermedia -> Guardado correctamente.
+✅ [320] Invenzis -> Guardado correctamente.
+✅ [321] Júbilo Estudios -> Guardado correctamente.
+✅ [322] K2B -> Guardado correctamente.
+✅ [323] Kreitech -> Guardado correctamente.
+✅ [324] Latechco -> Guardado correctamente.
+✅ [325] Light-it -> Guardado correctamente.
+✅ [326] LoopStudio -> Guardado correctamente.
+✅ [327] Markenetics -> Guardado correctamente.
+✅ [328] Marvik -> Guardado correctamente.
+⚠️ [329] Marvik -> Error 500
+✅ [330] MiCheque -> Guardado correctamente.
+✅ [331] Mideuda -> Guardado correctamente.
+✅ [332] Modelit -> Guardado correctamente.
+✅ [333] MonkeyLearn -> Guardado correctamente.
+✅ [334] Moove It -> Guardado correctamente.
+✅ [335] Nodum -> Guardado correctamente.
+✅ [336] Octobot -> Guardado correctamente.
+✅ [337] Onetree -> Guardado correctamente.
+✅ [338] OrangeLoops -> Guardado correctamente.
+✅ [339] Overactive -> Guardado correctamente.
+✅ [340] PedidosYa -> Guardado correctamente.
+✅ [341] Practia -> Guardado correctamente.
+✅ [342] Prex -> Guardado correctamente.
+✅ [343] PwC Uruguay -> Guardado correctamente.
+✅ [344] Pyxis -> Guardado correctamente.
+✅ [345] Qualabs -> Guardado correctamente.
+✅ [346] Quanam -> Guardado correctamente.
+✅ [347] Quantik -> Guardado correctamente.
+✅ [348] Qubika -> Guardado correctamente.
+✅ [349] Regum -> Guardado correctamente.
+✅ [350] Roche IT Hub -> Guardado correctamente.
+✅ [351] Sabre Uruguay -> Guardado correctamente.
+✅ [352] Scanntech -> Guardado correctamente.
+✅ [353] Sibra -> Guardado correctamente.
+✅ [354] SICFE -> Guardado correctamente.
+✅ [355] SISNET Software -> Guardado correctamente.
+✅ [356] Somnio Software -> Guardado correctamente.
+✅ [357] SpaceDev -> Guardado correctamente.
+✅ [358] Streaver -> Guardado correctamente.
+✅ [359] Switch Software -> Guardado correctamente.
+✅ [360] T-mapp UY -> Guardado correctamente.
+✅ [361] Tarmac -> Guardado correctamente.
+✅ [362] Tavano Team -> Guardado correctamente.
+✅ [363] ThalesLab -> Guardado correctamente.
+✅ [364] Thaloz -> Guardado correctamente.
+✅ [365] Tryolabs -> Guardado correctamente.
+⚠️ [366] Tryolabs -> Error 500
+⚠️ [367] Tryolabs -> Error 500
+✅ [368] Urudata Software -> Guardado correctamente.
+✅ [369] UruIT -> Guardado correctamente.
+✅ [370] Willinn -> Guardado correctamente.
+✅ [371] WyeWorks -> Guardado correctamente.
+✅ [372] Xmartlabs -> Guardado correctamente.
+✅ [373] Zarasa -> Guardado correctamente.
+✅ [374] Agendalo -> Guardado correctamente.
+✅ [375] Agentic Dream -> Guardado correctamente.
+✅ [376] Aimo -> Guardado correctamente.
+✅ [377] Altoken -> Guardado correctamente.
+✅ [378] Andape -> Guardado correctamente.
+⚠️ [379] Andape -> Error 500
+✅ [380] Appcolibri -> Guardado correctamente.
+⚠️ [381] Appcolibri -> Error 500
+✅ [382] Arkabia -> Guardado correctamente.
+✅ [383] Avanza -> Guardado correctamente.
+✅ [384] Ayphu Cloud -> Guardado correctamente.
+⚠️ [385] Ayphu Cloud -> Error 500
+✅ [386] Baldecash -> Guardado correctamente.
+✅ [387] Bioverse -> Guardado correctamente.
+✅ [388] Bizeus -> Guardado correctamente.
+⚠️ [389] Bizeus -> Error 500
+✅ [390] Buplat -> Guardado correctamente.
+⚠️ [391] Buplat -> Error 500
+✅ [392] Califica -> Guardado correctamente.
+✅ [393] Cambia FX -> Guardado correctamente.
+✅ [394] Cambio Seguro -> Guardado correctamente.
+✅ [395] Cedhinet -> Guardado correctamente.
+✅ [396] Chapa Cambio -> Guardado correctamente.
+✅ [397] Chazki -> Guardado correctamente.
+✅ [398] Crack The Code -> Guardado correctamente.
+✅ [399] Crehana -> Guardado correctamente.
+✅ [400] Culqi -> Guardado correctamente.
+✅ [401] Emptor -> Guardado correctamente.
+⚠️ [402] Emptor -> Error 500
+✅ [403] Fitco -> Guardado correctamente.
+✅ [404] Globant Perú -> Guardado correctamente.
+✅ [405] IT Oeste (Sede PE) -> Guardado correctamente.
+✅ [406] Joinnus -> Guardado correctamente.
+✅ [407] Juntoz -> Guardado correctamente.
+⚠️ [408] Juntoz -> Error 500
+✅ [409] Kambista -> Guardado correctamente.
+✅ [410] Keynua -> Guardado correctamente.
+✅ [411] Kushki Perú -> Guardado correctamente.
+✅ [412] Leasein -> Guardado correctamente.
+✅ [413] Leasy -> Guardado correctamente.
+✅ [414] LetyMind -> Guardado correctamente.
+✅ [415] Magnar AI -> Guardado correctamente.
+✅ [416] Monnet Payments -> Guardado correctamente.
+✅ [417] MyWorkIn -> Guardado correctamente.
+✅ [418] Netzum -> Guardado correctamente.
+✅ [419] Nutri Co -> Guardado correctamente.
+✅ [420] Olaclick -> Guardado correctamente.
+✅ [421] Prestamype -> Guardado correctamente.
+⚠️ [422] Prestamype -> Error 500
+✅ [423] Quantum Talent -> Guardado correctamente.
+✅ [424] RebajaTusCuentas -> Guardado correctamente.
+✅ [425] Restaurant.pe -> Guardado correctamente.
+⚠️ [426] Restaurant.pe -> Error 500
+✅ [427] Riqra -> Guardado correctamente.
+⚠️ [428] T-mapp PE -> Error 500
+✅ [429] Talently -> Guardado correctamente.
+✅ [430] Tandia -> Guardado correctamente.
+✅ [431] Tekton Labs -> Guardado correctamente.
+✅ [432] Tumi Robotics -> Guardado correctamente.
+✅ [433] uDocz -> Guardado correctamente.
+✅ [434] Vive Health -> Guardado correctamente.
+✅ [435] Yape -> Guardado correctamente.
+✅ [436] 10Code -> Guardado correctamente.
+✅ [437] 4andGo -> Guardado correctamente.
+✅ [438] Adila Fin -> Guardado correctamente.
+✅ [439] AlamedaDev -> Guardado correctamente.
+✅ [440] Almato Iberia -> Guardado correctamente.
+✅ [441] Amenitiz -> Guardado correctamente.
+✅ [442] Apiumhub -> Guardado correctamente.
+✅ [443] App Design -> Guardado correctamente.
+✅ [444] Appcinking -> Guardado correctamente.
+✅ [445] Arelance -> Guardado correctamente.
+✅ [446] BCNC Group -> Guardado correctamente.
+✅ [447] BEON.tech -> Guardado correctamente.
+✅ [448] Bit2Me -> Guardado correctamente.
+✅ [449] Blucactus -> Guardado correctamente.
+✅ [450] Bookline -> Guardado correctamente.
+✅ [451] Brico Depôt -> Guardado correctamente.
+✅ [452] Cabify -> Guardado correctamente.
+✅ [453] Cadabit -> Guardado correctamente.
+✅ [454] Capitole -> Guardado correctamente.
+✅ [455] CAS Training -> Guardado correctamente.
+✅ [456] Cellmat -> Guardado correctamente.
+✅ [457] Checkout -> Guardado correctamente.
+✅ [458] Clever Solar -> Guardado correctamente.
+✅ [459] Coderland -> Guardado correctamente.
+✅ [460] Colvin -> Guardado correctamente.
+✅ [461] Dana Assist -> Guardado correctamente.
+✅ [462] Digital Menta -> Guardado correctamente.
+✅ [463] Doonamis -> Guardado correctamente.
+✅ [464] Dribba -> Guardado correctamente.
+✅ [465] Eagora -> Guardado correctamente.
+✅ [466] Embat -> Guardado correctamente.
+✅ [467] Estudio Alfa -> Guardado correctamente.
+✅ [468] Factorial HR -> Guardado correctamente.
+✅ [469] Fairhall -> Guardado correctamente.
+✅ [470] Fever -> Guardado correctamente.
+✅ [471] Flat 101 -> Guardado correctamente.
+✅ [472] FlyDevs -> Guardado correctamente.
+✅ [473] Fracttal -> Guardado correctamente.
+✅ [474] Glovo -> Guardado correctamente.
+✅ [475] Goo Apps -> Guardado correctamente.
+✅ [476] Grupo NS -> Guardado correctamente.
+✅ [477] Hasten Group -> Guardado correctamente.
+✅ [478] Holded -> Guardado correctamente.
+✅ [479] Housfy -> Guardado correctamente.
+✅ [480] IDT -> Guardado correctamente.
+✅ [481] Impulsa3 -> Guardado correctamente.
+✅ [482] Innowise -> Guardado correctamente.
+✅ [483] Intelygenz -> Guardado correctamente.
+✅ [484] Internxt -> Guardado correctamente.
+✅ [485] ISVISOFT -> Guardado correctamente.
+✅ [486] Itzidata -> Guardado correctamente.
+✅ [487] KEAPPS -> Guardado correctamente.
+✅ [488] Klimber -> Guardado correctamente.
+✅ [489] knowmad mood -> Guardado correctamente.
+✅ [490] Kodas -> Guardado correctamente.
+✅ [491] Krell -> Guardado correctamente.
+✅ [492] Lasting Dynamics -> Guardado correctamente.
+✅ [493] Legna -> Guardado correctamente.
+✅ [494] Lingokids -> Guardado correctamente.
+✅ [495] Lookiero -> Guardado correctamente.
+✅ [496] Lynx View -> Guardado correctamente.
+✅ [497] Metricool -> Guardado correctamente.
+✅ [498] Michael Page -> Guardado correctamente.
+✅ [499] Nalcom -> Guardado correctamente.
+✅ [500] NexTret -> Guardado correctamente.
+✅ [501] Nubiral -> Guardado correctamente.
+✅ [502] Orbio -> Guardado correctamente.
+✅ [503] Passporter -> Guardado correctamente.
+✅ [504] Pearson -> Guardado correctamente.
+✅ [505] Plain Concepts -> Guardado correctamente.
+✅ [506] Preply -> Guardado correctamente.
+✅ [507] PSS -> Guardado correctamente.
+✅ [508] PTV Telecom -> Guardado correctamente.
+✅ [509] Qilimanjaro -> Guardado correctamente.
+✅ [510] Red Points -> Guardado correctamente.
+✅ [511] Seedor -> Guardado correctamente.
+✅ [512] Seidor -> Guardado correctamente.
+✅ [513] Seltime -> Guardado correctamente.
+✅ [514] Seqera -> Guardado correctamente.
+✅ [515] Sesame -> Guardado correctamente.
+✅ [516] Several.pro -> Guardado correctamente.
+✅ [517] Sngular -> Guardado correctamente.
+✅ [518] Solusoft -> Guardado correctamente.
+✅ [519] Team Secret -> Guardado correctamente.
+✅ [520] Techpanda -> Guardado correctamente.
+✅ [521] TravelPerk -> Guardado correctamente.
+✅ [522] Tux Sol. -> Guardado correctamente.
+✅ [523] Tuyu -> Guardado correctamente.
+✅ [524] Typeform -> Guardado correctamente.
+✅ [525] Vanadis -> Guardado correctamente.
+✅ [526] Vansia -> Guardado correctamente.
+✅ [527] Vidext -> Guardado correctamente.
+✅ [528] Voicemod -> Guardado correctamente.
+✅ [529] Wallapop -> Guardado correctamente.
+✅ [530] Wavestore -> Guardado correctamente.
+✅ [531] Wealthreader -> Guardado correctamente.
+✅ [532] Whale Tech -> Guardado correctamente.
+✅ [533] WNPower -> Guardado correctamente.
+✅ [534] wwwarcelona -> Guardado correctamente.
+✅ [535] ZATACA -> Guardado correctamente.
+✅ [536] 23people -> Guardado correctamente.
+✅ [537] 2BRAINS -> Guardado correctamente.
+✅ [538] 3IT -> Guardado correctamente.
+✅ [539] Acid Labs -> Guardado correctamente.
+✅ [540] ACL -> Guardado correctamente.
+✅ [541] Agence Chile -> Guardado correctamente.
+✅ [542] AgendaPro -> Guardado correctamente.
+✅ [543] AGtec -> Guardado correctamente.
+✅ [544] Alara -> Guardado correctamente.
+✅ [545] Almar Water -> Guardado correctamente.
+✅ [546] Applicant AI -> Guardado correctamente.
+✅ [547] Assetplan -> Guardado correctamente.
+✅ [548] ASTRA Group -> Guardado correctamente.
+✅ [549] ATENTUS -> Guardado correctamente.
+✅ [550] Baufest Chile -> Guardado correctamente.
+✅ [551] BC Tecnología -> Guardado correctamente.
+✅ [552] Betterfly -> Guardado correctamente.
+✅ [553] Bruno Fritsch -> Guardado correctamente.
+✅ [554] BSALE -> Guardado correctamente.
+✅ [555] Buk -> Guardado correctamente.
+✅ [556] Chipax -> Guardado correctamente.
+✅ [557] CleverIT -> Guardado correctamente.
+✅ [558] Coderslab.io -> Guardado correctamente.
+✅ [559] ComunidadFeliz -> Guardado correctamente.
+✅ [560] Darwin AI -> Guardado correctamente.
+✅ [561] Desert Point -> Guardado correctamente.
+✅ [562] Destacame -> Guardado correctamente.
+✅ [563] DomestikCo -> Guardado correctamente.
+✅ [564] Dynamic Devs -> Guardado correctamente.
+✅ [565] ElevateOS -> Guardado correctamente.
+✅ [566] Equifax Chile -> Guardado correctamente.
+✅ [567] Factor IT -> Guardado correctamente.
+✅ [568] Falabella Tech -> Guardado correctamente.
+✅ [569] Fintoc -> Guardado correctamente.
+✅ [570] Fintual -> Guardado correctamente.
+✅ [571] Forest -> Guardado correctamente.
+✅ [572] Galgo -> Guardado correctamente.
+✅ [573] GeCo -> Guardado correctamente.
+✅ [574] Genetec Chile -> Guardado correctamente.
+✅ [575] Gerabyte -> Guardado correctamente.
+✅ [576] Globant Chile -> Guardado correctamente.
+✅ [577] Go Partners -> Guardado correctamente.
+✅ [578] Houm -> Guardado correctamente.
+✅ [579] I2B -> Guardado correctamente.
+✅ [580] IT Oeste -> Guardado correctamente.
+✅ [581] ItExpertia -> Guardado correctamente.
+✅ [582] JetBridge -> Guardado correctamente.
+✅ [583] KDOCE -> Guardado correctamente.
+✅ [584] KLog.co -> Guardado correctamente.
+✅ [585] Krunchbox -> Guardado correctamente.
+✅ [586] Kuantaz -> Guardado correctamente.
+✅ [587] Lealtad360 -> Guardado correctamente.
+✅ [588] Legria -> Guardado correctamente.
+✅ [589] Lemontech -> Guardado correctamente.
+✅ [590] LeytonMedia -> Guardado correctamente.
+✅ [591] Lisit -> Guardado correctamente.
+✅ [592] M2M DATA -> Guardado correctamente.
+✅ [593] MACH -> Guardado correctamente.
+⚠️ [594] Magnar AI -> Error 500
+✅ [595] Magnet -> Guardado correctamente.
+✅ [596] ManosYa Chile -> Guardado correctamente.
+✅ [597] Neat -> Guardado correctamente.
+✅ [598] Neoris Chile -> Guardado correctamente.
+✅ [599] Netcoins -> Guardado correctamente.
+✅ [600] NeuralWorks -> Guardado correctamente.
+✅ [601] Nimbi -> Guardado correctamente.
+✅ [602] Nnodes -> Guardado correctamente.
+✅ [603] Norte Digital -> Guardado correctamente.
+✅ [604] NotCo -> Guardado correctamente.
+✅ [605] Phage Technologies -> Guardado correctamente.
+✅ [606] Pick Up Consultores -> Guardado correctamente.
+✅ [607] PleIQ -> Guardado correctamente.
+✅ [608] QuePlan.cl -> Guardado correctamente.
+✅ [609] Rankmi -> Guardado correctamente.
+✅ [610] Remote Waters -> Guardado correctamente.
+✅ [611] Retina Lab -> Guardado correctamente.
+✅ [612] Shinkansen -> Guardado correctamente.
+✅ [613] Shipex -> Guardado correctamente.
+✅ [614] SimpliRoute -> Guardado correctamente.
+✅ [615] SIPEngines -> Guardado correctamente.
+✅ [616] Sixmanager -> Guardado correctamente.
+✅ [617] Sodimac Tech -> Guardado correctamente.
+✅ [618] Tactic Growth -> Guardado correctamente.
+✅ [619] Talana -> Guardado correctamente.
+✅ [620] Tenpo -> Guardado correctamente.
+✅ [621] The Link IT -> Guardado correctamente.
+✅ [622] TicMoAI -> Guardado correctamente.
+✅ [623] Tinet -> Guardado correctamente.
+✅ [624] TOCTOC -> Guardado correctamente.
+✅ [625] Toku -> Guardado correctamente.
+✅ [626] Toteat -> Guardado correctamente.
+✅ [627] Transvip -> Guardado correctamente.
+✅ [628] TruckerCloud -> Guardado correctamente.
+✅ [629] Usercode -> Guardado correctamente.
+⚠️ [630] Usercode -> Error 500
+✅ [631] Xepelin -> Guardado correctamente.
+✅ [632] Zaelot -> Guardado correctamente.
+✅ [633] 10Pines -> Guardado correctamente.
+✅ [634] Acciona IT -> Guardado correctamente.
+✅ [635] Action Fintech -> Guardado correctamente.
+⚠️ [636] Adila Fin & Pay -> Error 500
+✅ [637] ADITI CONSULTING -> Guardado correctamente.
+✅ [638] Agree Market -> Guardado correctamente.
+✅ [639] Altoros -> Guardado correctamente.
+✅ [640] Artekium -> Guardado correctamente.
+✅ [641] Auth0 (Okta) -> Guardado correctamente.
+✅ [642] AW (Antes AW) -> Guardado correctamente.
+✅ [643] Azumo -> Guardado correctamente.
+⚠️ [644] Baufest -> Error 500
+✅ [645] Beeflow -> Guardado correctamente.
+⚠️ [646] Beon.tech -> Error 500
+✅ [647] Bitlogic -> Guardado correctamente.
+✅ [648] Bombieri -> Guardado correctamente.
+✅ [649] BufaloTech -> Guardado correctamente.
+✅ [650] Checkars (Kavak) -> Guardado correctamente.
+✅ [651] Circular -> Guardado correctamente.
+✅ [652] Cocos Capital -> Guardado correctamente.
+✅ [653] Coderio -> Guardado correctamente.
+✅ [654] COREBI -> Guardado correctamente.
+✅ [655] DApps Factory -> Guardado correctamente.
+✅ [656] Darwoft -> Guardado correctamente.
+✅ [657] EASYCOMMERCE -> Guardado correctamente.
+✅ [658] Enta Consulting -> Guardado correctamente.
+✅ [659] Exoft -> Guardado correctamente.
+✅ [660] Flux IT -> Guardado correctamente.
+⚠️ [661] FlyDevs -> Error 500
+✅ [662] FX Informática -> Guardado correctamente.
+✅ [663] Gen IT -> Guardado correctamente.
+✅ [664] Globant -> Guardado correctamente.
+✅ [665] GreenFlame -> Guardado correctamente.
+✅ [666] IT Patagonia -> Guardado correctamente.
+✅ [667] ITR SA -> Guardado correctamente.
+✅ [668] KELSOFT SA -> Guardado correctamente.
+⚠️ [669] Klimber -> Error 500
+✅ [670] Lebane -> Guardado correctamente.
+✅ [671] Lemon -> Guardado correctamente.
+✅ [672] Lenk -> Guardado correctamente.
+✅ [673] MachVision -> Guardado correctamente.
+✅ [674] Mapplics -> Guardado correctamente.
+✅ [675] Meikit -> Guardado correctamente.
+✅ [676] Mercado Libre -> Guardado correctamente.
+✅ [677] Mikroways -> Guardado correctamente.
+✅ [678] Moova -> Guardado correctamente.
+✅ [679] Mudafy -> Guardado correctamente.
+✅ [680] N5 Now -> Guardado correctamente.
+✅ [681] NaNLABS -> Guardado correctamente.
+⚠️ [682] Nubiral -> Error 500
+✅ [683] Nybble Group -> Guardado correctamente.
+✅ [684] Pachama -> Guardado correctamente.
+⚠️ [685] PedidosYa (Tech) -> Error 500
+✅ [686] Pex -> Guardado correctamente.
+✅ [687] Pomelo -> Guardado correctamente.
+✅ [688] Qbit -> Guardado correctamente.
+✅ [689] Quales Group -> Guardado correctamente.
+✅ [690] Qubik -> Guardado correctamente.
+✅ [691] Quick Pass -> Guardado correctamente.
+✅ [692] Rather Labs -> Guardado correctamente.
+✅ [693] Reyesoft -> Guardado correctamente.
+✅ [694] rintin -> Guardado correctamente.
+✅ [695] Santo Request -> Guardado correctamente.
+✅ [696] Siblings Software -> Guardado correctamente.
+✅ [697] Siembro -> Guardado correctamente.
+✅ [698] Simpleat -> Guardado correctamente.
+✅ [699] Snoop Consulting -> Guardado correctamente.
+✅ [700] Software Mind -> Guardado correctamente.
+✅ [701] SSPV -> Guardado correctamente.
+✅ [702] Suris Code -> Guardado correctamente.
+✅ [703] Takenos -> Guardado correctamente.
+✅ [704] Takenos -> Guardado correctamente.
+✅ [705] Tec5.tech -> Guardado correctamente.
+✅ [706] Teramot -> Guardado correctamente.
+✅ [707] Tiendanube -> Guardado correctamente.
+⚠️ [708] Tux Solutions -> Error 500
+✅ [709] Ualá -> Guardado correctamente.
+✅ [710] Unitech -> Guardado correctamente.
+✅ [711] Vates -> Guardado correctamente.
+✅ [712] Vignolo -> Guardado correctamente.
+✅ [713] Widergy -> Guardado correctamente.
+✅ [714] Wise CX -> Guardado correctamente.
+⚠️ [715] WNPower -> Error 500
+--- Fin de migración ---

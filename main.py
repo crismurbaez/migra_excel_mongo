@@ -5,11 +5,11 @@ import openpyxl
 import os
 
 # --- CONFIGURACIÓN ---
-FILE_NAME = "FILE_NAME"
-API_URL = "API_URL"
-LOG_FILE = "LOG_FILE"
-SHEET_NAME = "Hoja1"
-LAST_CODE = 287
+FILE_NAME = os.getenv("FILE_NAME")
+API_URL = os.getenv("API_URL")
+LOG_FILE = os.getenv("LOG_FILE")
+SHEET_NAME = os.getenv("SHEET_NAME")
+LAST_CODE = os.getenv("LAST_CODE")
 
 
 
