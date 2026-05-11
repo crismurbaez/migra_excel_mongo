@@ -11,8 +11,6 @@ LOG_FILE = os.getenv("LOG_FILE")
 SHEET_NAME = os.getenv("SHEET_NAME")
 LAST_CODE = os.getenv("LAST_CODE")
 
-
-
 def get_hyperlink(sheet, row_idx, col_name):
     try:
         # usamos el objeto 'sheet' que recibimos
