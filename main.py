@@ -8,6 +8,9 @@ import os
 FILE_NAME = "FILE_NAME"
 API_URL = "API_URL"
 LOG_FILE = "LOG_FILE"
+SHEET_NAME = "Hoja1"
+LAST_CODE = 287
+
 
 
 def get_hyperlink(sheet, row_idx, col_name):
@@ -41,11 +44,11 @@ def migrar_datos():
             log.write(f"\n--- Inicio de migración: {time.ctime()} ---\n")
 
             # 2. Definir el punto de inicio para el campo 'code'
-            ultimo_codigo = 287
+            ultimo_codigo = LAST_CODE
 
             # Cargar el libro de Excel una sola vez
             wb = openpyxl.load_workbook(FILE_NAME, data_only=False)
-            sheet = wb["Hoja1"]
+            sheet = wb[SHEET_NAME]
 
             # 3. Iterar sobre las filas
             for index, row in df.iterrows():
