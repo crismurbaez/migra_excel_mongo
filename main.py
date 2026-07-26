@@ -3,6 +3,9 @@ import requests
 import time
 import openpyxl
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # --- CONFIGURACIÓN ---
 FILE_NAME = os.getenv("FILE_NAME")
@@ -34,7 +37,8 @@ def get_hyperlink(sheet, row_idx, col_name):
 def migrar_datos():
     try:
         # 1. Leer el archivo Excel
-        df = pd.read_excel(FILE_NAME)
+        df = pd.read_excel(FILE_NAME, sheet_name=SHEET_NAME)
+        df.columns = df.columns.str.strip() # Eliminar espacios ocultos en los nombres de las columnas
         print(f"Archivo cargado. Se procesarán {len(df)} empresas.")
         
         # --- ********Abrir archivo de log ---
@@ -42,7 +46,7 @@ def migrar_datos():
             log.write(f"\n--- Inicio de migración: {time.ctime()} ---\n")
 
             # 2. Definir el punto de inicio para el campo 'code'
-            ultimo_codigo = LAST_CODE
+            ultimo_codigo = int(LAST_CODE)
 
             # Cargar el libro de Excel una sola vez
             wb = openpyxl.load_workbook(FILE_NAME, data_only=False)
@@ -62,7 +66,7 @@ def migrar_datos():
                     "name": str(row['name']).strip() if pd.notna(row['name']) else "",
                     "website": website_final, # Usamos el link extraído
                     "email": str(row['email']).strip().lower() if pd.notna(row['email']) else "",
-                    "te": "",
+                    "te": str(row['te']).strip() if pd.notna(row['te']) else "",
                     "link_origin": "IA Gemini - Búsqueda profunda",
                     "country": str(row['country']).strip() if pd.notna(row['country']) else "",
                     "details": str(row['details']).strip() if pd.notna(row['details']) else ""

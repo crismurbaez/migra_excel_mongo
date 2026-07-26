@@ -1,0 +1,715 @@
+
+--- Inicio de migración: Sun Jul 26 12:12:36 2026 ---
+
+--- Inicio de migración: Sun Jul 26 12:17:32 2026 ---
+
+--- Inicio de migración: Sun Jul 26 12:23:10 2026 ---
+✅ [716] 10Code Málaga -> Guardado correctamente.
+✅ [717] 10Code Sevilla -> Guardado correctamente.
+✅ [718] 10Code Software Engineering -> Guardado correctamente.
+✅ [719] Aconcagua Barcelona -> Guardado correctamente.
+✅ [720] Aconcagua Sevilla -> Guardado correctamente.
+✅ [721] Aconcagua Software -> Guardado correctamente.
+✅ [722] Agatek -> Guardado correctamente.
+✅ [723] Agatek Digital -> Guardado correctamente.
+✅ [724] Agatek Málaga -> Guardado correctamente.
+✅ [725] Agatek Sevilla -> Guardado correctamente.
+✅ [726] Agilia Center -> Guardado correctamente.
+✅ [727] Agilia Center Madrid -> Guardado correctamente.
+✅ [728] Aitaca -> Guardado correctamente.
+✅ [729] Aitaca Barcelona -> Guardado correctamente.
+✅ [730] Aitaca Valencia -> Guardado correctamente.
+✅ [731] Aitana Barcelona -> Guardado correctamente.
+✅ [732] Aitana Sevilla -> Guardado correctamente.
+✅ [733] Aitana TIC -> Guardado correctamente.
+✅ [734] Aitana Valencia -> Guardado correctamente.
+✅ [735] Alojalia Barcelona -> Guardado correctamente.
+✅ [736] Alojalia IT -> Guardado correctamente.
+✅ [737] Alojalia Madrid -> Guardado correctamente.
+✅ [738] Altia A Coruña -> Guardado correctamente.
+✅ [739] Altia Consultores -> Guardado correctamente.
+✅ [740] Altia Consultores Madrid -> Guardado correctamente.
+✅ [741] Altia Valencia -> Guardado correctamente.
+✅ [742] Amaritas Barcelona -> Guardado correctamente.
+✅ [743] Amaritas Madrid -> Guardado correctamente.
+✅ [744] Amaritas Sevilla -> Guardado correctamente.
+✅ [745] Amaritas Solutions -> Guardado correctamente.
+✅ [746] Arisoft -> Guardado correctamente.
+✅ [747] Arisoft Barcelona -> Guardado correctamente.
+✅ [748] Arisoft Madrid -> Guardado correctamente.
+✅ [749] Arisoft Sevilla -> Guardado correctamente.
+✅ [750] Arsys Internet -> Guardado correctamente.
+✅ [751] Arsys Logroño -> Guardado correctamente.
+✅ [752] Arsys Madrid -> Guardado correctamente.
+✅ [753] Artica Barcelona -> Guardado correctamente.
+✅ [754] Artica Sevilla -> Guardado correctamente.
+✅ [755] Artica ST -> Guardado correctamente.
+✅ [756] Artica Valencia -> Guardado correctamente.
+✅ [757] Aseuromatic -> Guardado correctamente.
+✅ [758] Aseuromatic Barcelona -> Guardado correctamente.
+✅ [759] Aseuromatic Valencia -> Guardado correctamente.
+✅ [760] Aunoa -> Guardado correctamente.
+✅ [761] Aunoa Madrid -> Guardado correctamente.
+✅ [762] Aunoa Sevilla -> Guardado correctamente.
+✅ [763] Aunoa Systems -> Guardado correctamente.
+✅ [764] Aunoa Valencia -> Guardado correctamente.
+✅ [765] Avansis -> Guardado correctamente.
+✅ [766] Avansis Barcelona -> Guardado correctamente.
+✅ [767] Avansis Madrid -> Guardado correctamente.
+✅ [768] Avansis Sevilla -> Guardado correctamente.
+✅ [769] Avantec -> Guardado correctamente.
+✅ [770] Avantec Bilbao -> Guardado correctamente.
+✅ [771] Avantec Digital -> Guardado correctamente.
+✅ [772] Avantec Málaga -> Guardado correctamente.
+✅ [773] Avantec San Sebastián -> Guardado correctamente.
+✅ [774] Avantec Sevilla -> Guardado correctamente.
+✅ [775] Avantec Sevilla Digital -> Guardado correctamente.
+✅ [776] Avantec Valencia -> Guardado correctamente.
+✅ [777] Axpe Barcelona -> Guardado correctamente.
+✅ [778] Axpe Consulting -> Guardado correctamente.
+✅ [779] Axpe Madrid -> Guardado correctamente.
+✅ [780] Axpe Valencia -> Guardado correctamente.
+✅ [781] Ayni Digital -> Guardado correctamente.
+✅ [782] Ayni Digital Barcelona -> Guardado correctamente.
+✅ [783] Ayni Digital Madrid -> Guardado correctamente.
+✅ [784] B2B 2000 -> Guardado correctamente.
+✅ [785] B2B 2000 Barcelona -> Guardado correctamente.
+✅ [786] B2B 2000 Madrid -> Guardado correctamente.
+✅ [787] B2B 2000 Valencia -> Guardado correctamente.
+✅ [788] BABEL Development & Tech -> Guardado correctamente.
+✅ [789] Babel Madrid -> Guardado correctamente.
+✅ [790] BABEL Sevilla -> Guardado correctamente.
+✅ [791] Babel Valencia -> Guardado correctamente.
+✅ [792] Basetis -> Guardado correctamente.
+✅ [793] Basetis Digital -> Guardado correctamente.
+✅ [794] Basetis Girona -> Guardado correctamente.
+✅ [795] Basetis Madrid -> Guardado correctamente.
+✅ [796] Basetis Valencia -> Guardado correctamente.
+✅ [797] Bewise Barcelona -> Guardado correctamente.
+✅ [798] Bewise Solutions -> Guardado correctamente.
+✅ [799] Bewise Valencia -> Guardado correctamente.
+✅ [800] Bidaia Bilbao -> Guardado correctamente.
+✅ [801] Bidaia San Sebastián -> Guardado correctamente.
+✅ [802] Bidaia Tech -> Guardado correctamente.
+✅ [803] Bidaiondo -> Guardado correctamente.
+✅ [804] Binatequa -> Guardado correctamente.
+⚠️ [805] Binatequa Mallorca -> Error 500
+✅ [806] Binatequa Palma -> Guardado correctamente.
+✅ [807] Bismart -> Guardado correctamente.
+✅ [808] Bismart Barcelona -> Guardado correctamente.
+✅ [809] Bismart Madrid -> Guardado correctamente.
+✅ [810] Bismart Valencia -> Guardado correctamente.
+✅ [811] Bitext -> Guardado correctamente.
+✅ [812] Bitext Barcelona -> Guardado correctamente.
+✅ [813] Bitext Madrid -> Guardado correctamente.
+✅ [814] Boreal Barcelona -> Guardado correctamente.
+✅ [815] Boreal IT -> Guardado correctamente.
+✅ [816] Boreal Madrid -> Guardado correctamente.
+✅ [817] Boreal Málaga -> Guardado correctamente.
+✅ [818] Boreal Sevilla -> Guardado correctamente.
+✅ [819] Bosonit -> Guardado correctamente.
+✅ [820] Bosonit Logroño -> Guardado correctamente.
+✅ [821] Bosonit Sevilla -> Guardado correctamente.
+✅ [822] Bosonit Zaragoza -> Guardado correctamente.
+✅ [823] Bounsel -> Guardado correctamente.
+✅ [824] Bounsel Barcelona -> Guardado correctamente.
+✅ [825] Bounsel Madrid -> Guardado correctamente.
+✅ [826] Bounsel Valencia -> Guardado correctamente.
+✅ [827] Brighthan -> Guardado correctamente.
+✅ [828] Brighthan Barcelona -> Guardado correctamente.
+✅ [829] Brighthan Madrid -> Guardado correctamente.
+✅ [830] Brighthan Sevilla -> Guardado correctamente.
+✅ [831] Cibersur Málaga -> Guardado correctamente.
+✅ [832] Cibersur Sevilla -> Guardado correctamente.
+✅ [833] Cibersur Tech -> Guardado correctamente.
+✅ [834] Claranet Barcelona -> Guardado correctamente.
+✅ [835] Claranet España -> Guardado correctamente.
+✅ [836] Claranet Madrid -> Guardado correctamente.
+✅ [837] Claranet Valencia -> Guardado correctamente.
+✅ [838] Clave Soluciones -> Guardado correctamente.
+✅ [839] Clave Soluciones A Coruña -> Guardado correctamente.
+✅ [840] Clave Soluciones Gijón -> Guardado correctamente.
+✅ [841] Clever Group -> Guardado correctamente.
+✅ [842] Clever Group Barcelona -> Guardado correctamente.
+✅ [843] Clever Group Madrid -> Guardado correctamente.
+✅ [844] Clever Group Sevilla -> Guardado correctamente.
+✅ [845] Clicsi Alicante -> Guardado correctamente.
+✅ [846] Clicsi Murcia -> Guardado correctamente.
+✅ [847] Clicsi Software -> Guardado correctamente.
+✅ [848] CodeContract -> Guardado correctamente.
+✅ [849] Codestack -> Guardado correctamente.
+✅ [850] Codestack Málaga -> Guardado correctamente.
+✅ [851] Codestack Sevilla -> Guardado correctamente.
+✅ [852] Codestack Valencia -> Guardado correctamente.
+✅ [853] Codigous Madrid -> Guardado correctamente.
+✅ [854] Codigous Murcia -> Guardado correctamente.
+✅ [855] Codigous Software -> Guardado correctamente.
+✅ [856] CodiTramuntana -> Guardado correctamente.
+✅ [857] CodiTramuntana Barcelona -> Guardado correctamente.
+✅ [858] CodiTramuntana Girona -> Guardado correctamente.
+✅ [859] CodiTramuntana Lleida -> Guardado correctamente.
+✅ [860] Codium -> Guardado correctamente.
+✅ [861] Codium Barcelona -> Guardado correctamente.
+✅ [862] Codium Madrid -> Guardado correctamente.
+✅ [863] Codium Sevilla -> Guardado correctamente.
+✅ [864] Codium Valencia -> Guardado correctamente.
+✅ [865] Conasa -> Guardado correctamente.
+✅ [866] Conasa Bilbao -> Guardado correctamente.
+✅ [867] Conasa Pamplona -> Guardado correctamente.
+✅ [868] Conasa Sevilla -> Guardado correctamente.
+✅ [869] Conasa Zaragoza -> Guardado correctamente.
+✅ [870] Cotesa -> Guardado correctamente.
+✅ [871] Cotesa Madrid -> Guardado correctamente.
+✅ [872] Cotesa Sevilla -> Guardado correctamente.
+✅ [873] Crono Barcelona -> Guardado correctamente.
+✅ [874] Crono Group -> Guardado correctamente.
+✅ [875] Crono Sevilla -> Guardado correctamente.
+✅ [876] Crono Valencia -> Guardado correctamente.
+✅ [877] Cuatroochenta -> Guardado correctamente.
+✅ [878] Cuatroochenta Madrid -> Guardado correctamente.
+✅ [879] Cuatroochenta Valencia -> Guardado correctamente.
+✅ [880] Databay Barcelona -> Guardado correctamente.
+✅ [881] Databay Madrid -> Guardado correctamente.
+✅ [882] Databay Solutions -> Guardado correctamente.
+✅ [883] Datalia -> Guardado correctamente.
+✅ [884] Datalia Bilbao -> Guardado correctamente.
+✅ [885] Datalia San Sebastián -> Guardado correctamente.
+✅ [886] Datisa -> Guardado correctamente.
+✅ [887] Datisa Barcelona -> Guardado correctamente.
+✅ [888] Datisa Valencia -> Guardado correctamente.
+✅ [889] Delsol Barcelona -> Guardado correctamente.
+✅ [890] Delsol Software -> Guardado correctamente.
+✅ [891] Deusto Software Bilbao -> Guardado correctamente.
+✅ [892] Deusto Software Factory -> Guardado correctamente.
+✅ [893] Deusto Software Madrid -> Guardado correctamente.
+✅ [894] Dinahosting -> Guardado correctamente.
+✅ [895] Dinahosting A Coruña -> Guardado correctamente.
+✅ [896] Dinahosting Vigo -> Guardado correctamente.
+✅ [897] Dinycon Bilbao -> Guardado correctamente.
+✅ [898] Dinycon Madrid -> Guardado correctamente.
+✅ [899] Dinycon San Sebastián -> Guardado correctamente.
+✅ [900] Dinycon Systems -> Guardado correctamente.
+✅ [901] Doonamis -> Guardado correctamente.
+✅ [902] Doonamis Barcelona -> Guardado correctamente.
+✅ [903] Doonamis Madrid -> Guardado correctamente.
+✅ [904] Doonamis Valencia -> Guardado correctamente.
+✅ [905] Dripix Barcelona -> Guardado correctamente.
+✅ [906] Dripix Madrid -> Guardado correctamente.
+✅ [907] DRIPIX Tech -> Guardado correctamente.
+✅ [908] DRIPIX Valencia -> Guardado correctamente.
+✅ [909] DS Soluciones Barcelona -> Guardado correctamente.
+✅ [910] DS Soluciones Digitales -> Guardado correctamente.
+✅ [911] DS Soluciones Madrid -> Guardado correctamente.
+✅ [912] Ebasnet -> Guardado correctamente.
+✅ [913] Eidosmed -> Guardado correctamente.
+✅ [914] Eidosmed Barcelona -> Guardado correctamente.
+✅ [915] Eidosmed Madrid -> Guardado correctamente.
+✅ [916] Eidosmed Valencia -> Guardado correctamente.
+✅ [917] e-Intelligent -> Guardado correctamente.
+✅ [918] e-Intelligent Barcelona -> Guardado correctamente.
+✅ [919] e-Intelligent Valencia -> Guardado correctamente.
+✅ [920] Ender Barcelona -> Guardado correctamente.
+✅ [921] Ender Factoría de Software -> Guardado correctamente.
+✅ [922] Ender Valencia -> Guardado correctamente.
+✅ [923] Eneko Bilbao -> Guardado correctamente.
+✅ [924] Eneko San Sebastián -> Guardado correctamente.
+✅ [925] Eneko Software -> Guardado correctamente.
+✅ [926] Extra Software -> Guardado correctamente.
+✅ [927] Extra Software Barcelona -> Guardado correctamente.
+✅ [928] Extra Software Valencia -> Guardado correctamente.
+✅ [929] Genera Barcelona -> Guardado correctamente.
+✅ [930] Genera Madrid -> Guardado correctamente.
+✅ [931] Genera Sevilla -> Guardado correctamente.
+✅ [932] Genera Software -> Guardado correctamente.
+✅ [933] Genera Valencia -> Guardado correctamente.
+✅ [934] Genera Zaragoza -> Guardado correctamente.
+✅ [935] Gestmédica -> Guardado correctamente.
+✅ [936] Gestmedica Barcelona -> Guardado correctamente.
+✅ [937] Gestmedica Madrid -> Guardado correctamente.
+✅ [938] Getech Barcelona -> Guardado correctamente.
+✅ [939] Getech Soluciones -> Guardado correctamente.
+✅ [940] Getech Valencia -> Guardado correctamente.
+✅ [941] Gfi España (Inetum) -> Guardado correctamente.
+✅ [942] Gfi Valencia -> Guardado correctamente.
+✅ [943] Gft España -> Guardado correctamente.
+✅ [944] Gft Madrid -> Guardado correctamente.
+✅ [945] Guadaltel -> Guardado correctamente.
+✅ [946] Guadaltel Madrid -> Guardado correctamente.
+✅ [947] Guadaltel Sevilla -> Guardado correctamente.
+✅ [948] Hiberus Barcelona -> Guardado correctamente.
+✅ [949] Hiberus Madrid -> Guardado correctamente.
+✅ [950] Hiberus Tecnología -> Guardado correctamente.
+✅ [951] Hiberus Zaragoza -> Guardado correctamente.
+✅ [952] Ibermática -> Guardado correctamente.
+✅ [953] Ibermática Bilbao -> Guardado correctamente.
+✅ [954] Ibermática San Sebastián -> Guardado correctamente.
+✅ [955] Ibermática Valencia -> Guardado correctamente.
+✅ [956] Icinetic -> Guardado correctamente.
+✅ [957] Icinetic Barcelona -> Guardado correctamente.
+✅ [958] Icinetic Madrid -> Guardado correctamente.
+✅ [959] Icinetic Sevilla -> Guardado correctamente.
+✅ [960] Igalia -> Guardado correctamente.
+✅ [961] Igalia A Coruña -> Guardado correctamente.
+✅ [962] Igalia Santiago -> Guardado correctamente.
+✅ [963] Imatia A Coruña -> Guardado correctamente.
+✅ [964] Imatia Innovation -> Guardado correctamente.
+✅ [965] Imatia Madrid -> Guardado correctamente.
+✅ [966] Imatia Vigo -> Guardado correctamente.
+⚠️ [967] Impulsa3 -> Error 500
+✅ [968] Impulsa3 Barcelona -> Guardado correctamente.
+✅ [969] Inetum Barcelona -> Guardado correctamente.
+✅ [970] Inetum Madrid -> Guardado correctamente.
+✅ [971] Infordisa -> Guardado correctamente.
+✅ [972] Infordisa Barcelona -> Guardado correctamente.
+✅ [973] Infordisa Girona -> Guardado correctamente.
+✅ [974] Inforges -> Guardado correctamente.
+✅ [975] Inforges Alicante -> Guardado correctamente.
+✅ [976] Inforges Valencia -> Guardado correctamente.
+✅ [977] Inforpress Digital -> Guardado correctamente.
+✅ [978] Infortec Barcelona -> Guardado correctamente.
+✅ [979] Infortec Consultores -> Guardado correctamente.
+✅ [980] Infortec Madrid -> Guardado correctamente.
+✅ [981] Infortec Sevilla -> Guardado correctamente.
+✅ [982] Infortic -> Guardado correctamente.
+✅ [983] Infortic Sevilla -> Guardado correctamente.
+✅ [984] Infortic Valencia -> Guardado correctamente.
+✅ [985] Infortisa Barcelona -> Guardado correctamente.
+✅ [986] Infortisa Digital -> Guardado correctamente.
+✅ [987] Infortisa Digital Barcelona -> Guardado correctamente.
+✅ [988] Infortisa Digital Madrid -> Guardado correctamente.
+✅ [989] Infortisa Digital Valencia -> Guardado correctamente.
+✅ [990] Infortisa Labs -> Guardado correctamente.
+✅ [991] Infortisa Valencia -> Guardado correctamente.
+✅ [992] Innetvm -> Guardado correctamente.
+✅ [993] Innetvm Alicante -> Guardado correctamente.
+✅ [994] Innetvm Valencia -> Guardado correctamente.
+✅ [995] Innobautech -> Guardado correctamente.
+✅ [996] Innobautech Alicante -> Guardado correctamente.
+✅ [997] Innobautech Valencia -> Guardado correctamente.
+✅ [998] InnovaCommerce -> Guardado correctamente.
+✅ [999] InnovaCommerce Barcelona -> Guardado correctamente.
+✅ [1000] Innovacommerce Madrid -> Guardado correctamente.
+✅ [1001] Innovacommerce Valencia -> Guardado correctamente.
+✅ [1002] Innowhere -> Guardado correctamente.
+✅ [1003] Innowhere Barcelona -> Guardado correctamente.
+✅ [1004] Innowhere Madrid -> Guardado correctamente.
+✅ [1005] Innowhere Sevilla -> Guardado correctamente.
+✅ [1006] Innux Barcelona -> Guardado correctamente.
+✅ [1007] Innux Madrid -> Guardado correctamente.
+✅ [1008] Innux Software -> Guardado correctamente.
+✅ [1009] Inology -> Guardado correctamente.
+✅ [1010] Inology Barcelona -> Guardado correctamente.
+✅ [1011] Inology Madrid -> Guardado correctamente.
+✅ [1012] Inology Sevilla -> Guardado correctamente.
+✅ [1013] Inology Valencia -> Guardado correctamente.
+✅ [1014] Inology Zaragoza -> Guardado correctamente.
+✅ [1015] Insa (IBM Group) -> Guardado correctamente.
+✅ [1016] Insa Barcelona -> Guardado correctamente.
+✅ [1017] Insa Valencia -> Guardado correctamente.
+✅ [1018] Intelygenz -> Guardado correctamente.
+✅ [1019] Intelygenz Barcelona -> Guardado correctamente.
+✅ [1020] Intelygenz Madrid -> Guardado correctamente.
+✅ [1021] Intelygenz Sevilla -> Guardado correctamente.
+✅ [1022] Iron Mountain España Tech -> Guardado correctamente.
+✅ [1023] Irontec -> Guardado correctamente.
+✅ [1024] Irontec Barcelona -> Guardado correctamente.
+✅ [1025] Irontec Bilbao -> Guardado correctamente.
+✅ [1026] Irontec San Sebastián -> Guardado correctamente.
+✅ [1027] Iseco Barcelona -> Guardado correctamente.
+✅ [1028] Iseco Madrid -> Guardado correctamente.
+✅ [1029] Iseco Sevilla -> Guardado correctamente.
+✅ [1030] Iseco Systems -> Guardado correctamente.
+✅ [1031] Itelligent Cádiz -> Guardado correctamente.
+✅ [1032] Itelligent Information Technologies -> Guardado correctamente.
+✅ [1033] Itelligent Sevilla -> Guardado correctamente.
+✅ [1034] Izertis -> Guardado correctamente.
+✅ [1035] Izertis Barcelona -> Guardado correctamente.
+✅ [1036] Izertis Gijón -> Guardado correctamente.
+✅ [1037] Izertis Madrid -> Guardado correctamente.
+✅ [1038] Keonn Barcelona -> Guardado correctamente.
+✅ [1039] Keonn Madrid -> Guardado correctamente.
+✅ [1040] Keonn Technologies -> Guardado correctamente.
+✅ [1041] Keonn Valencia -> Guardado correctamente.
+✅ [1042] King of App -> Guardado correctamente.
+✅ [1043] King of App Barcelona -> Guardado correctamente.
+✅ [1044] King of App Tarragona -> Guardado correctamente.
+✅ [1045] Kiteris -> Guardado correctamente.
+✅ [1046] Kiteris Barcelona -> Guardado correctamente.
+✅ [1047] Kiteris Madrid -> Guardado correctamente.
+✅ [1048] Kmaleon Barcelona -> Guardado correctamente.
+✅ [1049] Kmaleon Madrid -> Guardado correctamente.
+✅ [1050] Kmaleon Sevilla -> Guardado correctamente.
+✅ [1051] Kmaleon Software -> Guardado correctamente.
+✅ [1052] Kmaleon Valencia -> Guardado correctamente.
+✅ [1053] Kzgunea San Sebastián -> Guardado correctamente.
+✅ [1054] Kzgunea Tech Services -> Guardado correctamente.
+✅ [1055] Lãda Tech -> Guardado correctamente.
+✅ [1056] Lada Tech Asturias -> Guardado correctamente.
+✅ [1057] Lãda Tech Bilbao -> Guardado correctamente.
+✅ [1058] Lãerion Barcelona -> Guardado correctamente.
+✅ [1059] Lãerion IT -> Guardado correctamente.
+✅ [1060] Lãerion Málaga -> Guardado correctamente.
+✅ [1061] Lãerion Software -> Guardado correctamente.
+✅ [1062] Lãerion Zaragoza -> Guardado correctamente.
+✅ [1063] Lãnea Computación -> Guardado correctamente.
+✅ [1064] Linea Computacion Barcelona -> Guardado correctamente.
+✅ [1065] Linea Computacion Sevilla -> Guardado correctamente.
+✅ [1066] Linke IT -> Guardado correctamente.
+✅ [1067] Linke IT Barcelona -> Guardado correctamente.
+✅ [1068] Linke IT Madrid -> Guardado correctamente.
+✅ [1069] Linke IT Sevilla -> Guardado correctamente.
+✅ [1070] Lyra Digital -> Guardado correctamente.
+✅ [1071] Lyra Digital Barcelona -> Guardado correctamente.
+✅ [1072] Lyra Digital Madrid -> Guardado correctamente.
+✅ [1073] Manfred Madrid -> Guardado correctamente.
+✅ [1074] Mática Tech -> Guardado correctamente.
+✅ [1075] Matica Tech Barcelona -> Guardado correctamente.
+✅ [1076] Matica Tech Madrid -> Guardado correctamente.
+✅ [1077] Mática Tech Sevilla -> Guardado correctamente.
+✅ [1078] Mecexis Madrid -> Guardado correctamente.
+✅ [1079] Mecexis Studio -> Guardado correctamente.
+✅ [1080] Microdaten -> Guardado correctamente.
+✅ [1081] Microdaten Málaga -> Guardado correctamente.
+✅ [1082] Microdaten Sevilla -> Guardado correctamente.
+✅ [1083] Microforum -> Guardado correctamente.
+✅ [1084] Microforum Barcelona -> Guardado correctamente.
+✅ [1085] Microforum Madrid -> Guardado correctamente.
+✅ [1086] Microforum Valencia -> Guardado correctamente.
+✅ [1087] Microgestió -> Guardado correctamente.
+✅ [1088] Microgestio Barcelona -> Guardado correctamente.
+✅ [1089] Microgestio Girona -> Guardado correctamente.
+✅ [1090] Morpheon Barcelona -> Guardado correctamente.
+✅ [1091] Morpheon Madrid -> Guardado correctamente.
+✅ [1092] Morpheon Studio -> Guardado correctamente.
+✅ [1093] Nanobyte -> Guardado correctamente.
+✅ [1094] Nanobyte Madrid -> Guardado correctamente.
+✅ [1095] Nanobyte Sevilla -> Guardado correctamente.
+✅ [1096] Nanobyte Valencia -> Guardado correctamente.
+✅ [1097] Nanook Barcelona -> Guardado correctamente.
+✅ [1098] Nanook Madrid -> Guardado correctamente.
+✅ [1099] Nanook Software -> Guardado correctamente.
+✅ [1100] Nanook Valencia -> Guardado correctamente.
+✅ [1101] Nativapps Barcelona -> Guardado correctamente.
+✅ [1102] Nativapps Madrid -> Guardado correctamente.
+✅ [1103] Nativpps -> Guardado correctamente.
+✅ [1104] Nativpps Valencia -> Guardado correctamente.
+✅ [1105] Neoris Barcelona -> Guardado correctamente.
+✅ [1106] Neoris España -> Guardado correctamente.
+✅ [1107] Neoris Madrid -> Guardado correctamente.
+✅ [1108] Neosistec -> Guardado correctamente.
+✅ [1109] Neosistec Alicante -> Guardado correctamente.
+✅ [1110] Neosistec Murcia -> Guardado correctamente.
+✅ [1111] Neotecnia -> Guardado correctamente.
+✅ [1112] Neotecnia A Coruña -> Guardado correctamente.
+✅ [1113] Neotecnia Vigo -> Guardado correctamente.
+✅ [1114] Nersa Málaga -> Guardado correctamente.
+✅ [1115] Nersa Sevilla -> Guardado correctamente.
+✅ [1116] Nersa Software -> Guardado correctamente.
+✅ [1117] Netmind -> Guardado correctamente.
+✅ [1118] Netmind Barcelona -> Guardado correctamente.
+✅ [1119] Netmind Madrid -> Guardado correctamente.
+✅ [1120] Netmind Valencia -> Guardado correctamente.
+✅ [1121] Nexo IT -> Guardado correctamente.
+✅ [1122] Nexo XXI -> Guardado correctamente.
+✅ [1123] Nexo XXI Madrid -> Guardado correctamente.
+✅ [1124] Nexo XXI Sevilla -> Guardado correctamente.
+✅ [1125] Nexo XXI Valencia -> Guardado correctamente.
+✅ [1126] NexTret -> Guardado correctamente.
+✅ [1127] NexTret Barcelona -> Guardado correctamente.
+✅ [1128] Nextret Madrid -> Guardado correctamente.
+✅ [1129] Nexus Geographics -> Guardado correctamente.
+✅ [1130] Nexus Geographics Barcelona -> Guardado correctamente.
+✅ [1131] Nexus Geographics Girona -> Guardado correctamente.
+✅ [1132] Niteco Barcelona -> Guardado correctamente.
+✅ [1133] Niteco España -> Guardado correctamente.
+✅ [1134] Niteco Madrid -> Guardado correctamente.
+✅ [1135] Nivelics -> Guardado correctamente.
+✅ [1136] Nivelics Barcelona -> Guardado correctamente.
+✅ [1137] Nivelics Madrid -> Guardado correctamente.
+✅ [1138] Nivelics Málaga -> Guardado correctamente.
+✅ [1139] Nivelics Sevilla -> Guardado correctamente.
+✅ [1140] Nivelics Tech -> Guardado correctamente.
+✅ [1141] Nivelics Valencia -> Guardado correctamente.
+✅ [1142] Noddus -> Guardado correctamente.
+✅ [1143] Noddus Barcelona -> Guardado correctamente.
+✅ [1144] Noddus Madrid -> Guardado correctamente.
+✅ [1145] Noddus Valencia -> Guardado correctamente.
+✅ [1146] Nologin Barcelona -> Guardado correctamente.
+✅ [1147] Nologin Bilbao -> Guardado correctamente.
+✅ [1148] Nologin Consulting -> Guardado correctamente.
+✅ [1149] Nologin Europe -> Guardado correctamente.
+✅ [1150] Nologin Málaga -> Guardado correctamente.
+✅ [1151] Nologin Sevilla -> Guardado correctamente.
+✅ [1152] Nologin Zaragoza -> Guardado correctamente.
+✅ [1153] Nter Madrid -> Guardado correctamente.
+✅ [1154] Nter Málaga -> Guardado correctamente.
+✅ [1155] Nter Sevilla -> Guardado correctamente.
+✅ [1156] Nter Software -> Guardado correctamente.
+✅ [1157] Nter Valencia -> Guardado correctamente.
+✅ [1158] Nubicuo -> Guardado correctamente.
+✅ [1159] Nubicuo Barcelona -> Guardado correctamente.
+✅ [1160] Nubicuo Valencia -> Guardado correctamente.
+✅ [1161] Ocrex Barcelona -> Guardado correctamente.
+✅ [1162] Ocrex Digital -> Guardado correctamente.
+✅ [1163] Ocrex Madrid -> Guardado correctamente.
+✅ [1164] Ocrex Sevilla -> Guardado correctamente.
+✅ [1165] Onestic -> Guardado correctamente.
+✅ [1166] Onestic Barcelona -> Guardado correctamente.
+✅ [1167] Onestic Málaga -> Guardado correctamente.
+✅ [1168] Onestic Sevilla -> Guardado correctamente.
+✅ [1169] Onestic Tech -> Guardado correctamente.
+✅ [1170] Onestic Valencia -> Guardado correctamente.
+✅ [1171] Openbravo Barcelona -> Guardado correctamente.
+✅ [1172] Openbravo España -> Guardado correctamente.
+✅ [1173] Openbravo Madrid -> Guardado correctamente.
+✅ [1174] Openbravo Valencia -> Guardado correctamente.
+✅ [1175] Opinno -> Guardado correctamente.
+✅ [1176] Opinno Barcelona -> Guardado correctamente.
+✅ [1177] Opinno Madrid -> Guardado correctamente.
+✅ [1178] Opinno Valencia -> Guardado correctamente.
+✅ [1179] Optima Solutions -> Guardado correctamente.
+✅ [1180] Osiux Barcelona -> Guardado correctamente.
+✅ [1181] Osiux IT Solutions -> Guardado correctamente.
+✅ [1182] Padees Barcelona -> Guardado correctamente.
+✅ [1183] Padees Sevilla -> Guardado correctamente.
+✅ [1184] Padees Software -> Guardado correctamente.
+✅ [1185] Padees Valencia -> Guardado correctamente.
+✅ [1186] Plain Concepts -> Guardado correctamente.
+✅ [1187] Plain Concepts Barcelona -> Guardado correctamente.
+✅ [1188] Plain Concepts Sevilla -> Guardado correctamente.
+✅ [1189] Plain Concepts Valencia -> Guardado correctamente.
+✅ [1190] Quality Soft -> Guardado correctamente.
+✅ [1191] Quality Soft Barcelona -> Guardado correctamente.
+✅ [1192] Quality Soft Madrid -> Guardado correctamente.
+✅ [1193] Quality Soft Valencia -> Guardado correctamente.
+✅ [1194] Quiter Bilbao -> Guardado correctamente.
+✅ [1195] Quiter Santander -> Guardado correctamente.
+✅ [1196] Quiter Sevilla -> Guardado correctamente.
+✅ [1197] Quiter Systems -> Guardado correctamente.
+✅ [1198] Quonext -> Guardado correctamente.
+✅ [1199] Quonext Alicante -> Guardado correctamente.
+✅ [1200] Quonext Barcelona -> Guardado correctamente.
+✅ [1201] Quonext Digital -> Guardado correctamente.
+✅ [1202] Quonext Sevilla -> Guardado correctamente.
+✅ [1203] Quonext Valencia -> Guardado correctamente.
+✅ [1204] Rivero Software -> Guardado correctamente.
+✅ [1205] Rivero Software Barcelona -> Guardado correctamente.
+✅ [1206] Rivero Software Madrid -> Guardado correctamente.
+✅ [1207] Rivero Software Sevilla -> Guardado correctamente.
+✅ [1208] Sapas Barcelona -> Guardado correctamente.
+✅ [1209] Sapas Digital -> Guardado correctamente.
+✅ [1210] Sapas Madrid -> Guardado correctamente.
+✅ [1211] Satec -> Guardado correctamente.
+✅ [1212] Satec Barcelona -> Guardado correctamente.
+✅ [1213] Satec Madrid -> Guardado correctamente.
+✅ [1214] Satec Sevilla -> Guardado correctamente.
+✅ [1215] SDelsol Jaén -> Guardado correctamente.
+✅ [1216] SDelsol Madrid -> Guardado correctamente.
+✅ [1217] Seidor Madrid -> Guardado correctamente.
+✅ [1218] Seidor Tech -> Guardado correctamente.
+✅ [1219] Semicrol -> Guardado correctamente.
+✅ [1220] Semicrol Barcelona -> Guardado correctamente.
+✅ [1221] Semicrol Madrid -> Guardado correctamente.
+✅ [1222] Semicrol Santander -> Guardado correctamente.
+✅ [1223] Seringe -> Guardado correctamente.
+✅ [1224] Seringe Málaga -> Guardado correctamente.
+✅ [1225] Seringe Málaga Tech -> Guardado correctamente.
+✅ [1226] Seringe Sevilla -> Guardado correctamente.
+✅ [1227] Seringe Software -> Guardado correctamente.
+✅ [1228] Seringe Valencia -> Guardado correctamente.
+✅ [1229] Sernova Barcelona -> Guardado correctamente.
+✅ [1230] Sernova IT -> Guardado correctamente.
+✅ [1231] Sernova Madrid -> Guardado correctamente.
+✅ [1232] Seys Madrid -> Guardado correctamente.
+✅ [1233] Seys Tecnologías -> Guardado correctamente.
+✅ [1234] Siex Badajoz -> Guardado correctamente.
+✅ [1235] Siex Mérida -> Guardado correctamente.
+✅ [1236] SiS Core -> Guardado correctamente.
+✅ [1237] SiS Core Valencia -> Guardado correctamente.
+✅ [1238] Slania Málaga -> Guardado correctamente.
+✅ [1239] Slania Sevilla -> Guardado correctamente.
+✅ [1240] Slania Software -> Guardado correctamente.
+✅ [1241] SlashMobility -> Guardado correctamente.
+✅ [1242] SlashMobility Barcelona -> Guardado correctamente.
+✅ [1243] SlashMobility Madrid -> Guardado correctamente.
+✅ [1244] Sngular -> Guardado correctamente.
+✅ [1245] Sngular Bilbao -> Guardado correctamente.
+✅ [1246] Sngular Sevilla -> Guardado correctamente.
+✅ [1247] Sngular Valencia -> Guardado correctamente.
+✅ [1248] Sngular Zaragoza -> Guardado correctamente.
+✅ [1249] Softec Barcelona -> Guardado correctamente.
+✅ [1250] Softec Internet -> Guardado correctamente.
+✅ [1251] Softec Madrid -> Guardado correctamente.
+✅ [1252] Softec Sevilla -> Guardado correctamente.
+✅ [1253] Softeng -> Guardado correctamente.
+✅ [1254] Softeng Barcelona -> Guardado correctamente.
+✅ [1255] Softeng Madrid -> Guardado correctamente.
+✅ [1256] SoftneX -> Guardado correctamente.
+✅ [1257] SoftneX Barcelona -> Guardado correctamente.
+✅ [1258] SoftneX Sevilla -> Guardado correctamente.
+✅ [1259] Softnex Valencia -> Guardado correctamente.
+✅ [1260] Softonic Barcelona -> Guardado correctamente.
+✅ [1261] Softonic Bilbao -> Guardado correctamente.
+✅ [1262] Softonic Developer Network -> Guardado correctamente.
+✅ [1263] Softonic Madrid -> Guardado correctamente.
+✅ [1264] Softonic R&D -> Guardado correctamente.
+✅ [1265] Softonic Sevilla -> Guardado correctamente.
+✅ [1266] Softonic Valencia -> Guardado correctamente.
+✅ [1267] Sol programmer -> Guardado correctamente.
+✅ [1268] Sol programmer Málaga -> Guardado correctamente.
+✅ [1269] Sol programmer Sevilla -> Guardado correctamente.
+✅ [1270] Solbyte Madrid -> Guardado correctamente.
+✅ [1271] Solbyte Servicios Tecnológicos -> Guardado correctamente.
+✅ [1272] Solnet IT -> Guardado correctamente.
+✅ [1273] Solnet Málaga -> Guardado correctamente.
+✅ [1274] Solnet Sevilla -> Guardado correctamente.
+✅ [1275] Soluciones Cuatroochenta -> Guardado correctamente.
+✅ [1276] Soluciones GIS -> Guardado correctamente.
+✅ [1277] Soluciones Mizar -> Guardado correctamente.
+✅ [1278] Soluciones Mizar Bilbao -> Guardado correctamente.
+✅ [1279] Soluciones Mizar San Sebastián -> Guardado correctamente.
+✅ [1280] Soluciones SIEX -> Guardado correctamente.
+✅ [1281] Solupress -> Guardado correctamente.
+✅ [1282] Solupress Barcelona -> Guardado correctamente.
+✅ [1283] Solupress Madrid -> Guardado correctamente.
+✅ [1284] Solupress Valencia -> Guardado correctamente.
+✅ [1285] Solutec -> Guardado correctamente.
+✅ [1286] Solutec A Coruña -> Guardado correctamente.
+✅ [1287] Solutec Vigo -> Guardado correctamente.
+✅ [1288] Solutel -> Guardado correctamente.
+✅ [1289] Solutia Barcelona -> Guardado correctamente.
+✅ [1290] Solutia Global Health Solutions -> Guardado correctamente.
+✅ [1291] Solutia Madrid -> Guardado correctamente.
+✅ [1292] Solutia Sevilla -> Guardado correctamente.
+✅ [1293] Solutium Barcelona -> Guardado correctamente.
+✅ [1294] Solutium IT -> Guardado correctamente.
+✅ [1295] Solutium Madrid -> Guardado correctamente.
+✅ [1296] Solutium Valencia -> Guardado correctamente.
+✅ [1297] Synergic Partners -> Guardado correctamente.
+✅ [1298] Synergic Partners Barcelona -> Guardado correctamente.
+✅ [1299] Synergic Partners Madrid -> Guardado correctamente.
+✅ [1300] Synergic Partners Valencia -> Guardado correctamente.
+✅ [1301] Sytel -> Guardado correctamente.
+✅ [1302] Sytel Barcelona -> Guardado correctamente.
+✅ [1303] Sytel Sevilla -> Guardado correctamente.
+✅ [1304] Tecnalia Bilbao -> Guardado correctamente.
+✅ [1305] Tecnalia Ventures -> Guardado correctamente.
+✅ [1306] Tecnoabi -> Guardado correctamente.
+✅ [1307] Tecnoabi Madrid -> Guardado correctamente.
+✅ [1308] Tecnocode -> Guardado correctamente.
+✅ [1309] Tecnocode Barcelona -> Guardado correctamente.
+✅ [1310] Tecnocode Málaga -> Guardado correctamente.
+✅ [1311] Tecnocode Sevilla -> Guardado correctamente.
+✅ [1312] Tecnoempleo Madrid -> Guardado correctamente.
+✅ [1313] Tecnomedia -> Guardado correctamente.
+✅ [1314] Tecnomedia Gijón -> Guardado correctamente.
+✅ [1315] Tecnomedia Oviedo -> Guardado correctamente.
+✅ [1316] Tecsdel -> Guardado correctamente.
+✅ [1317] Tecsdel Barcelona -> Guardado correctamente.
+✅ [1318] Tecsdel Valencia -> Guardado correctamente.
+✅ [1319] Tecsdel Zaragoza -> Guardado correctamente.
+✅ [1320] Tecsify Barcelona -> Guardado correctamente.
+✅ [1321] Tecsify Madrid -> Guardado correctamente.
+✅ [1322] Tecsify Sevilla -> Guardado correctamente.
+✅ [1323] Tecsify Software -> Guardado correctamente.
+✅ [1324] Tecsisa -> Guardado correctamente.
+✅ [1325] Tecsisa Barcelona -> Guardado correctamente.
+✅ [1326] Tecsisa Madrid -> Guardado correctamente.
+✅ [1327] Tecsisa Sevilla -> Guardado correctamente.
+✅ [1328] Tecsisa Valencia -> Guardado correctamente.
+✅ [1329] Ticnova Group -> Guardado correctamente.
+✅ [1330] Ticnova Madrid -> Guardado correctamente.
+✅ [1331] Ticnova Sevilla -> Guardado correctamente.
+✅ [1332] Ticnova Tarragona -> Guardado correctamente.
+✅ [1333] Treactiva -> Guardado correctamente.
+✅ [1334] Treactiva Málaga -> Guardado correctamente.
+✅ [1335] Treactiva Sevilla -> Guardado correctamente.
+✅ [1336] Trekkus Barcelona -> Guardado correctamente.
+✅ [1337] Trekkus Girona -> Guardado correctamente.
+✅ [1338] Trekkus Tech -> Guardado correctamente.
+✅ [1339] Ubikare -> Guardado correctamente.
+✅ [1340] Ubikwa Barcelona -> Guardado correctamente.
+✅ [1341] Ubikwa Girona -> Guardado correctamente.
+✅ [1342] Ubikwa Systems -> Guardado correctamente.
+✅ [1343] Ubikwa Valencia -> Guardado correctamente.
+✅ [1344] Varadero Barcelona -> Guardado correctamente.
+✅ [1345] Varadero Software Factory -> Guardado correctamente.
+✅ [1346] Varadero Valencia -> Guardado correctamente.
+✅ [1347] Vass Barcelona -> Guardado correctamente.
+✅ [1348] VASS Digital -> Guardado correctamente.
+✅ [1349] Vass Madrid -> Guardado correctamente.
+✅ [1350] VASS Valencia -> Guardado correctamente.
+✅ [1351] Velneo -> Guardado correctamente.
+✅ [1352] Velneo Madrid -> Guardado correctamente.
+✅ [1353] Velneo Vigo -> Guardado correctamente.
+✅ [1354] Velonet -> Guardado correctamente.
+✅ [1355] Velonet Barcelona -> Guardado correctamente.
+✅ [1356] Vía Célere Tech -> Guardado correctamente.
+✅ [1357] Videsk -> Guardado correctamente.
+✅ [1358] Videsk Barcelona -> Guardado correctamente.
+✅ [1359] Videsk Madrid -> Guardado correctamente.
+✅ [1360] Videsk Málaga -> Guardado correctamente.
+✅ [1361] Videsk Sevilla -> Guardado correctamente.
+✅ [1362] Videsk Tech -> Guardado correctamente.
+✅ [1363] Videsk Valencia -> Guardado correctamente.
+✅ [1364] Webimpacto -> Guardado correctamente.
+✅ [1365] Webimpacto Barcelona -> Guardado correctamente.
+✅ [1366] Webimpacto Madrid -> Guardado correctamente.
+✅ [1367] Webneasy -> Guardado correctamente.
+✅ [1368] Webneasy Barcelona -> Guardado correctamente.
+✅ [1369] Webneasy Madrid -> Guardado correctamente.
+✅ [1370] Webneasy Sevilla -> Guardado correctamente.
+✅ [1371] Wiberico Barcelona -> Guardado correctamente.
+✅ [1372] Wiberico Digital -> Guardado correctamente.
+✅ [1373] Wiberico Sevilla -> Guardado correctamente.
+✅ [1374] Wiberico Valencia -> Guardado correctamente.
+✅ [1375] Wibertek -> Guardado correctamente.
+✅ [1376] Wibertek Alicante -> Guardado correctamente.
+✅ [1377] Wibertek Valencia -> Guardado correctamente.
+✅ [1378] Wokode -> Guardado correctamente.
+✅ [1379] Wokode Barcelona -> Guardado correctamente.
+✅ [1380] Wokode Sevilla -> Guardado correctamente.
+✅ [1381] Wokode Valencia -> Guardado correctamente.
+✅ [1382] Wualai Barcelona -> Guardado correctamente.
+✅ [1383] Wualai Madrid -> Guardado correctamente.
+✅ [1384] Wualai Sevilla -> Guardado correctamente.
+✅ [1385] Wualai Software -> Guardado correctamente.
+✅ [1386] Yaco Barcelona -> Guardado correctamente.
+✅ [1387] Yaco Madrid -> Guardado correctamente.
+✅ [1388] Yaco Sevilla -> Guardado correctamente.
+✅ [1389] Yaco Sistemas -> Guardado correctamente.
+✅ [1390] Ymant Barcelona -> Guardado correctamente.
+✅ [1391] Ymant Servicios Informáticos -> Guardado correctamente.
+✅ [1392] Ymant Valencia -> Guardado correctamente.
+✅ [1393] Zecat Barcelona -> Guardado correctamente.
+✅ [1394] Zecat Digital -> Guardado correctamente.
+✅ [1395] Zecat Sevilla -> Guardado correctamente.
+✅ [1396] Zemsania Barcelona -> Guardado correctamente.
+✅ [1397] Zemsania Global Group -> Guardado correctamente.
+✅ [1398] Zemsania Madrid -> Guardado correctamente.
+✅ [1399] Zentricx -> Guardado correctamente.
+✅ [1400] Zentricx Barcelona -> Guardado correctamente.
+✅ [1401] Zentricx Madrid -> Guardado correctamente.
+✅ [1402] Zentricx Sevilla -> Guardado correctamente.
+✅ [1403] Zitious -> Guardado correctamente.
+✅ [1404] Zitious A Coruña -> Guardado correctamente.
+✅ [1405] Zitious Vigo -> Guardado correctamente.
+✅ [1406] Zitycard -> Guardado correctamente.
+✅ [1407] Zitycard Madrid -> Guardado correctamente.
+✅ [1408] Zitycard Zaragoza -> Guardado correctamente.
+✅ [1409] Zubi Labs -> Guardado correctamente.
+✅ [1410] Zubi Labs Madrid -> Guardado correctamente.
+✅ [1411] Zubi Labs Valencia -> Guardado correctamente.
+✅ [1412] Zucchetti España -> Guardado correctamente.
+✅ [1413] Zuzuek -> Guardado correctamente.
+✅ [1414] Zuzuek Bilbao -> Guardado correctamente.
+✅ [1415] Zuzuek San Sebastián -> Guardado correctamente.
+✅ [1416] Zuzuek Valencia -> Guardado correctamente.
+✅ [1417] ZYLK -> Guardado correctamente.
+✅ [1418] Zylk Bilbao -> Guardado correctamente.
+✅ [1419] Zylk Madrid -> Guardado correctamente.
+✅ [1420] ZYLK Sevilla -> Guardado correctamente.
+✅ [1421] Zylon -> Guardado correctamente.
+✅ [1422] Zylon Barcelona -> Guardado correctamente.
+✅ [1423] Zylon Madrid -> Guardado correctamente.
+--- Fin de migración ---
